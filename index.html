@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="dI6exdR8B0zHvIs5lv0yph1A-p8S-BlXwOm_nG7QXHw" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete guide to Smart Square Wellstar staff login, scheduling, and shift management for healthcare workers. Learn how to access schedules, swap shifts, and request time off.">
+    <meta name="keywords" content="Smart Square Wellstar, staff login, healthcare scheduling, shift management, hospital staffing">
+    <meta name="author" content="Healthcare Systems">
+    <link rel="canonical" href="https://wellstarsmart.vercel.app/">
+    <title>Smart Square Wellstar: Staff Login and Schedule Access Guide</title>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+
+<!-- Language -->
+<meta http-equiv="content-language" content="en">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://wellstarsmart.vercel.app/">
+<link rel="alternate" hreflang="x-default" href="https://wellstarsmart.vercel.app/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Smart Square Wellstar: Staff Login and Schedule Access Guide">
+<meta property="og:description" content="Guide to Smart Square Wellstar staff login, scheduling tools, shift swaps and healthcare workforce management.">
+<meta property="og:url" content="https://wellstarsmart.vercel.app/">
+<meta property="og:site_name" content="Smart Square Wellstar Guide">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Smart Square Wellstar Staff Login Guide">
+<meta name="twitter:description" content="Learn how healthcare employees access schedules, swap shifts and manage staffing through Smart Square Wellstar.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"Article",
+"headline":"Smart Square Wellstar Staff Login and Schedule Guide",
+"description":"Complete guide explaining Smart Square Wellstar login, hospital scheduling tools and workforce management features.",
+"image":"https://wellstarsmart.vercel.app/cover.jpg",
+"author":{
+"@type":"Organization",
+"name":"Healthcare Systems"
+},
+"publisher":{
+"@type":"Organization",
+"name":"Healthcare Systems",
+"logo":{
+"@type":"ImageObject",
+"url":"https://wellstarsmart.vercel.app/logo.png"
+}
+},
+"mainEntityOfPage":{
+"@type":"WebPage",
+"@id":"https://wellstarsmart.vercel.app/"
+},
+"datePublished":"2026-03-04",
+"dateModified":"2026-03-04"
+}
+</script>
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"FAQPage",
+"mainEntity":[
+{
+"@type":"Question",
+"name":"What is Smart Square Wellstar used for?",
+"acceptedAnswer":{
+"@type":"Answer",
+"text":"Smart Square Wellstar is a healthcare workforce scheduling system used by hospital staff to view schedules, manage shifts and request time off."
+}
+},
+{
+"@type":"Question",
+"name":"How do employees log into Smart Square Wellstar?",
+"acceptedAnswer":{
+"@type":"Answer",
+"text":"Employees log in through the hospital Smart Square portal using their assigned username and password provided by the healthcare organization."
+}
+},
+{
+"@type":"Question",
+"name":"Can staff swap shifts using Smart Square?",
+"acceptedAnswer":{
+"@type":"Answer",
+"text":"Yes. Staff can request shift swaps through the Smart Square dashboard and supervisors review the request before approval."
+}
+},
+{
+"@type":"Question",
+"name":"Does Smart Square show future work schedules?",
+"acceptedAnswer":{
+"@type":"Answer",
+"text":"Yes. The Smart Square dashboard shows upcoming shifts in calendar format allowing employees to plan work schedules in advance."
+}
+}
+]
+}
+</script>
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"BreadcrumbList",
+"itemListElement":[
+{
+"@type":"ListItem",
+"position":1,
+"name":"Home",
+"item":"https://wellstarsmart.vercel.app/"
+},
+{
+"@type":"ListItem",
+"position":2,
+"name":"Smart Square Wellstar Guide",
+"item":"https://wellstarsmart.vercel.app/"
+}
+]
+}
+</script>
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"Organization",
+"name":"Healthcare Systems",
+"url":"https://wellstarsmart.vercel.app/",
+"logo":"https://wellstarsmart.vercel.app/logo.png"
+}
+</script>
+    <style>
+        /* CSS Variables for Theme */
+        :root {
+            --primary-color: #10b981;
+            --primary-dark: #059669;
+            --primary-light: #d1fae5;
+            --bg-light: #ffffff;
+            --bg-secondary-light: #f3f4f6;
+            --text-dark: #1f2937;
+            --text-secondary: #6b7280;
+            --border-color: #e5e7eb;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        [data-theme="dark"] {
+            --primary-color: #10b981;
+            --primary-dark: #34d399;
+            --primary-light: #064e3b;
+            --bg-light: #1f2937;
+            --bg-secondary-light: #111827;
+            --text-dark: #f3f4f6;
+            --text-secondary: #d1d5db;
+            --border-color: #374151;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Poppins', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            transition: var(--transition);
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--bg-light);
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+            z-index: 100;
+            transition: var(--transition);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: -0.5px;
+        }
+
+        .header-controls {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.875rem;
+            transition: var(--transition);
+        }
+
+        .theme-toggle:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 4rem 2rem;
+            border-radius: 16px;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 1rem;
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        /* Container */
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: var(--bg-secondary-light);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+
+        .toc h2 {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        .toc ul {
+            list-style: none;
+        }
+
+        .toc li {
+            margin-bottom: 0.75rem;
+        }
+
+        .toc a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            display: block;
+            padding: 0.5rem;
+            border-left: 3px solid transparent;
+            padding-left: 1rem;
+        }
+
+        .toc a:hover {
+            color: var(--primary-color);
+            border-left-color: var(--primary-color);
+            padding-left: 1.25rem;
+        }
+
+        .toc ul ul {
+            margin-left: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .toc ul ul a {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        /* Article Content */
+        .article-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        /* Card Styling */
+        .card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+
+        /* Intro Card */
+        .intro-card {
+            background: linear-gradient(135deg, var(--primary-light) 0%, rgba(16, 185, 129, 0.05) 100%);
+            border-left: 4px solid var(--primary-color);
+        }
+
+        [data-theme="dark"] .intro-card {
+            background: linear-gradient(135deg, var(--primary-light) 0%, rgba(16, 185, 129, 0.1) 100%);
+        }
+
+        .intro-card p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-dark);
+        }
+
+        /* Typography */
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-light);
+        }
+
+        h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        /* Nested Content Boxes */
+        .subsection {
+            background: var(--bg-secondary-light);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            border-left: 3px solid var(--primary-color);
+        }
+
+        .subsection h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        /* Lists */
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+            line-height: 1.8;
+        }
+
+        /* Info Boxes */
+        .info-box {
+            background: linear-gradient(135deg, var(--primary-light) 0%, rgba(16, 185, 129, 0.08) 100%);
+            border-left: 4px solid var(--primary-color);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+        }
+
+        [data-theme="dark"] .info-box {
+            background: linear-gradient(135deg, var(--primary-light) 0%, rgba(16, 185, 129, 0.15) 100%);
+        }
+
+        .info-box strong {
+            color: var(--primary-dark);
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            background: var(--bg-secondary-light);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            border-left: 3px solid var(--primary-color);
+        }
+
+        .faq-item strong {
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 0.75rem;
+            font-size: 1.05rem;
+        }
+
+        .faq-item p {
+            margin: 0;
+            color: var(--text-secondary);
+        }
+
+        /* Scroll to Top Button */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+            z-index: 50;
+        }
+
+        .scroll-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-4px);
+        }
+
+        .scroll-to-top.show {
+            display: flex;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            main {
+                padding: 1.5rem;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .toc {
+                position: static;
+                margin-bottom: 2rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            h3 {
+                font-size: 1.1rem;
+            }
+
+            .hero {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .card {
+                padding: 1.5rem;
+            }
+
+            nav {
+                padding: 1rem;
+            }
+
+            .logo {
+                font-size: 1.25rem;
+            }
+
+            .header-controls {
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            main {
+                padding: 1rem;
+            }
+
+            .hero {
+                padding: 2rem 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+
+            h3 {
+                font-size: 1rem;
+            }
+
+            .card {
+                padding: 1rem;
+            }
+
+            .toc {
+                padding: 1rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 0.75rem;
+            }
+
+            .header-controls {
+                width: 100%;
+            }
+
+            .theme-toggle {
+                flex: 1;
+            }
+
+            .scroll-to-top {
+                width: 45px;
+                height: 45px;
+                font-size: 1.25rem;
+                bottom: 1.5rem;
+                right: 1.5rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            header, .scroll-to-top, .toc {
+                display: none;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                page-break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+        }
+
+        /* Smooth Transitions */
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+            text-decoration: underline;
+        }
+
+        strong {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Smart Square Wellstar</div>
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">↑</button>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Smart Square Wellstar</h1>
+            <p>Staff Login and Schedule Access Guide</p>
+        </section>
+
+        <div class="container">
+            <!-- Table of Contents -->
+            <aside class="toc">
+                <h2>Contents</h2>
+                <ul>
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#what-is">What Is Smart Square Wellstar?</a></li>
+                    <li><a href="#why-hospitals">Why Hospitals Use Smart Square</a></li>
+                    <li><a href="#how-helps">How Smart Square Helps</a></li>
+                    <li><a href="#staff-login">Staff Login Process</a>
+                        <ul>
+                            <li><a href="#login-steps">Login Steps</a></li>
+                            <li><a href="#dashboard">Dashboard Information</a></li>
+                            <li><a href="#secure-login">Secure Login Importance</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#manage-schedules">Manage Work Schedules</a>
+                        <ul>
+                            <li><a href="#view-shifts">View Upcoming Shifts</a></li>
+                            <li><a href="#shift-swaps">Shift Swap Requests</a></li>
+                            <li><a href="#time-off">Request Time Off</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#workforce-planning">Workforce Planning</a>
+                        <ul>
+                            <li><a href="#manager-data">Manager Data Usage</a></li>
+                            <li><a href="#prevent-shortages">Prevent Shortages</a></li>
+                            <li><a href="#scheduling-importance">Scheduling Importance</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#faq">Frequently Asked Questions</a></li>
+                </ul>
+            </aside>
+
+            <!-- Article Content -->
+            <article class="article-content">
+                <!-- Introduction -->
+                <section id="introduction" class="card intro-card">
+                    <p>You want a simple way to check your work schedule, swap shifts, or request time off without calling the hospital office. Many healthcare staff members need quick access to their schedules because hospital shifts often change. A digital system solves that problem.</p>
+                    <p>Smart Square Wellstar is the system used by many employees inside the Wellstar health system. It lets staff view schedules, manage shifts, and keep staffing balanced across departments. Employees log in securely through <a href="https://wellstarsmart.com/" target="_blank">wellstarsmartsquare</a>, see their assigned shifts, and request schedule changes in a few clicks.</p>
+                    <p>Hospitals need accurate staffing every day. Therefore, a scheduling platform helps managers place the right number of nurses, technicians, and medical staff on each shift. At the same time, workers can see updates quickly without confusion.</p>
+                    <p>This guide explains how Smart Square Wellstar works, how employees log in, and how the schedule system supports hospital staffing.</p>
+                </section>
+
+                <!-- What Is Smart Square Wellstar -->
+                <section id="what-is" class="card">
+                    <h2>What Is Smart Square Wellstar?</h2>
+                    <p>Smart Square Wellstar is a healthcare workforce scheduling platform used by Wellstar employees to manage shifts, view schedules, and maintain staffing balance across departments. The platform connects hospital scheduling data with employee access tools.</p>
+                    <p>Hospitals use workforce systems to control staffing levels. However, healthcare staffing requires more accuracy than most industries. Patient care depends on the correct number of nurses and support staff at all times.</p>
+                    <p>Smart Square solves this problem through digital scheduling tools.</p>
+                </section>
+
+                <!-- Why Do Hospitals Use Smart Square Scheduling -->
+                <section id="why-hospitals" class="card">
+                    <h2>Why Do Hospitals Use Smart Square Scheduling?</h2>
+                    <p>Hospitals use Smart Square scheduling to control workforce planning and shift assignments. The platform helps hospital managers track staffing levels in real time.</p>
+                    <p>Healthcare facilities operate 24 hours a day. Therefore, managers must schedule multiple shifts every day. These shifts include morning shifts, evening shifts, and overnight shifts.</p>
+                    <p>Without digital scheduling tools, staff members may not know when schedules change. However, Smart Square allows quick updates. When a manager adjusts a shift, employees can see the update through their login account.</p>
+                    <p>Several hospital roles rely on this scheduling system, including:</p>
+                    <ul>
+                        <li>Nurses such as registered nurses and nurse practitioners</li>
+                        <li>Medical technicians such as lab technicians and imaging staff</li>
+                        <li>Patient care assistants</li>
+                        <li>Administrative hospital staff</li>
+                    </ul>
+                    <p>Each role has different shift patterns. Therefore, a workforce system helps organize schedules without confusion.</p>
+                </section>
+
+                <!-- How Does Smart Square Help Hospital Staffing -->
+                <section id="how-helps" class="card">
+                    <h2>How Does Smart Square Help Hospital Staffing?</h2>
+                    <p>Smart Square helps hospitals maintain safe staffing levels. The platform collects schedule data, shift assignments, and employee availability.</p>
+                    <p>Managers use this information to balance staff across hospital units.</p>
+                    <p>For example, departments include:</p>
+                    <ul>
+                        <li>Emergency departments</li>
+                        <li>Intensive care units</li>
+                        <li>Surgical units</li>
+                        <li>Outpatient clinics</li>
+                    </ul>
+                    <p>Each department needs a specific number of staff per shift. Therefore, Smart Square provides visibility into staffing numbers.</p>
+                    <p>If a department becomes understaffed, managers can adjust schedules or allow shift swaps. This feature helps prevent gaps in patient care coverage.</p>
+                </section>
+
+                <!-- How Does Smart Square Wellstar Staff Login Work -->
+                <section id="staff-login" class="card">
+                    <h2>How Does Smart Square Wellstar Staff Login Work?</h2>
+                    <p>Smart Square Wellstar staff login allows employees to securely access their schedules, shift details, and time-off requests through an online portal.</p>
+                    <p>Hospital staff receive login credentials from their organization. These credentials normally include a username and password connected to the hospital network.</p>
+
+                    <!-- What Steps Are Used to Log Into Smart Square -->
+                    <div class="subsection">
+                        <h3 id="login-steps">What Steps Are Used to Log Into Smart Square?</h3>
+                        <p>Employees log into the Smart Square portal using a standard login process. The process normally includes three steps.</p>
+                        <ol>
+                            <li>Open the Smart Square Wellstar login page.</li>
+                            <li>Enter the assigned username and password.</li>
+                            <li>Confirm access through the hospital authentication system.</li>
+                        </ol>
+                        <p>After login, the dashboard loads automatically. The dashboard displays shift schedules, department assignments, and staffing alerts.</p>
+                        <p>Some hospitals also use multi-factor authentication. Therefore, staff may receive a verification code through email or mobile authentication apps.</p>
+                    </div>
+
+                    <!-- What Information Appears in the Staff Dashboard -->
+                    <div class="subsection">
+                        <h3 id="dashboard">What Information Appears in the Staff Dashboard?</h3>
+                        <p>The Smart Square dashboard shows staff scheduling information in a clear layout.</p>
+                        <p>Employees usually see several items on the main screen:</p>
+                        <ul>
+                            <li>Current work schedule</li>
+                            <li>Upcoming shifts</li>
+                            <li>Shift swap requests</li>
+                            <li>Time-off request status</li>
+                            <li>Department staffing updates</li>
+                        </ul>
+                        <p>Each section updates in real time. Therefore, employees can see schedule changes quickly.</p>
+                        <p>Healthcare workers often check schedules before arriving for work. For example, nurses may review shift assignments before starting a shift. The dashboard allows this without contacting supervisors.</p>
+                    </div>
+
+                    <!-- Why Is Secure Login Important -->
+                    <div class="subsection">
+                        <h3 id="secure-login">Why Is Secure Login Important for Healthcare Systems?</h3>
+                        <p>Secure login protects hospital data and employee records. Healthcare organizations must follow strict privacy rules for staff systems.</p>
+                        <p>Smart Square uses secure login methods to protect sensitive data.</p>
+                        <p>Protected information includes:</p>
+                        <ul>
+                            <li>Staff personal details</li>
+                            <li>Work schedules</li>
+                            <li>Department staffing data</li>
+                            <li>Internal hospital operations</li>
+                        </ul>
+                        <p>Unauthorized access could disrupt hospital operations. Therefore, authentication systems help protect staff data and maintain system reliability.</p>
+                    </div>
+                </section>
+
+                <!-- How Can Staff View and Manage Work Schedules -->
+                <section id="manage-schedules" class="card">
+                    <h2>How Can Staff View and Manage Work Schedules?</h2>
+                    <p>Staff can view and manage work schedules inside the <a href="https://wellstarsmart.netlify.app/" target="_blank">Smart Square</a> Wellstar portal through the schedule dashboard.</p>
+                    <p>Hospital schedules often change based on staffing needs. Therefore, employees must check schedules frequently.</p>
+
+                    <!-- How Do Employees View Upcoming Shifts -->
+                    <div class="subsection">
+                        <h3 id="view-shifts">How Do Employees View Upcoming Shifts?</h3>
+                        <p>Employees view upcoming shifts directly on the Smart Square schedule page.</p>
+                        <p>The schedule screen normally displays shifts in calendar format. Each shift shows details such as date, time, and department assignment.</p>
+                        <p>For example, schedule entries may include:</p>
+                        <ul>
+                            <li>Monday 7:00 AM to 3:00 PM, Surgical Unit</li>
+                            <li>Tuesday 3:00 PM to 11:00 PM, Emergency Department</li>
+                            <li>Friday 11:00 PM to 7:00 AM, ICU</li>
+                        </ul>
+                        <p>Staff can scroll through weeks or months to see future schedules.</p>
+                        <p>Additionally, some systems allow staff to download schedule reports for personal planning.</p>
+                    </div>
+
+                    <!-- How Do Shift Swap Requests Work -->
+                    <div class="subsection">
+                        <h3 id="shift-swaps">How Do Shift Swap Requests Work?</h3>
+                        <p>Shift swaps allow employees to exchange shifts with coworkers when needed. The Smart Square platform includes tools to manage these requests.</p>
+                        <p>The process usually follows these steps:</p>
+                        <ol>
+                            <li>An employee selects the shift they want to swap.</li>
+                            <li>The system shows coworkers eligible for that shift.</li>
+                            <li>A swap request is sent for approval.</li>
+                            <li>A supervisor reviews the request.</li>
+                            <li>If approved, the schedule updates automatically.</li>
+                        </ol>
+                        <p>Hospitals use approval steps because staffing rules must remain balanced. For example, certain units require licensed nurses instead of assistants.</p>
+                        <p>Therefore, the system checks qualifications before approving swaps.</p>
+                    </div>
+
+                    <!-- How Can Staff Request Time Off -->
+                    <div class="subsection">
+                        <h3 id="time-off">How Can Staff Request Time Off?</h3>
+                        <p>Employees submit time-off requests through the Smart Square dashboard.</p>
+                        <p>The request process normally includes:</p>
+                        <ul>
+                            <li>Selecting a date range</li>
+                            <li>Choosing the reason for leave</li>
+                            <li>Submitting the request for supervisor review</li>
+                        </ul>
+                        <p>Managers review the request based on staffing needs.</p>
+                        <p>If approved, the system blocks those dates from the schedule. This prevents conflicts with other shifts.</p>
+                        <p>Healthcare facilities often require early notice for time-off requests. Therefore, staff should submit requests several weeks before planned leave.</p>
+                    </div>
+                </section>
+
+                <!-- How Does Smart Square Support Hospital Workforce Planning -->
+                <section id="workforce-planning" class="card">
+                    <h2>How Does Smart Square Support Hospital Workforce Planning?</h2>
+                    <p>Smart Square supports hospital workforce planning by helping managers balance staffing levels across departments and shifts.</p>
+                    <p>Hospitals must maintain specific staffing ratios. These ratios ensure patient safety and quality care.</p>
+
+                    <!-- How Do Managers Use Smart Square Data -->
+                    <div class="subsection">
+                        <h3 id="manager-data">How Do Managers Use Smart Square Data?</h3>
+                        <p>Managers use scheduling data to track staffing coverage across departments.</p>
+                        <p>The system provides several workforce metrics, including:</p>
+                        <ul>
+                            <li>Staff availability</li>
+                            <li>Scheduled staff per shift</li>
+                            <li>Department staffing gaps</li>
+                            <li>Overtime hours</li>
+                        </ul>
+                        <p>Managers review these numbers before approving schedule changes.</p>
+                        <p>For example, if an ICU unit requires six nurses per shift, the system alerts managers when staffing falls below that number.</p>
+                        <p>Therefore, managers can adjust schedules quickly.</p>
+                    </div>
+
+                    <!-- How Does the System Help Prevent Staffing Shortages -->
+                    <div class="subsection">
+                        <h3 id="prevent-shortages">How Does the System Help Prevent Staffing Shortages?</h3>
+                        <p>The platform helps prevent shortages by showing staffing gaps early.</p>
+                        <p>Healthcare departments often face sudden schedule changes due to illness or emergencies. However, Smart Square allows managers to fill these gaps quickly.</p>
+                        <p>Common solutions include:</p>
+                        <ul>
+                            <li>Calling available staff</li>
+                            <li>Offering extra shifts</li>
+                            <li>Allowing shift swaps</li>
+                        </ul>
+                        <p>Because the system tracks availability, managers can identify available staff quickly.</p>
+                        <p>This feature reduces last-minute staffing problems.</p>
+                    </div>
+
+                    <!-- Why Is Workforce Scheduling Important in Healthcare -->
+                    <div class="subsection">
+                        <h3 id="scheduling-importance">Why Is Workforce Scheduling Important in Healthcare?</h3>
+                        <p>Workforce scheduling is essential because hospitals must operate continuously.</p>
+                        <p>Patient care depends on consistent staffing.</p>
+                        <p>Proper scheduling supports:</p>
+                        <ul>
+                            <li>Patient safety</li>
+                            <li>Efficient department operations</li>
+                            <li>Staff workload balance</li>
+                        </ul>
+                        <p>Without accurate schedules, departments may become overloaded with work. Therefore, workforce platforms help maintain stable operations.</p>
+                        <p>Smart Square provides centralized scheduling tools that help healthcare organizations manage staff efficiently.</p>
+                    </div>
+                </section>
+
+                <!-- Frequently Asked Questions -->
+                <section id="faq" class="card">
+                    <h2>Frequently Asked Questions</h2>
+
+                    <div class="faq-item">
+                        <strong>What is Smart Square Wellstar used for?</strong>
+                        <p>Smart Square Wellstar is used by healthcare employees to view work schedules, swap shifts, and request time off. The platform helps hospitals manage staffing levels and ensure departments have the correct number of staff members during each shift.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <strong>How do employees log into Smart Square Wellstar?</strong>
+                        <p>Employees log in through the hospital Smart Square portal using their assigned username and password. Some hospitals also require a second verification step to protect staff data and maintain secure system access.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <strong>Can staff swap shifts using Smart Square?</strong>
+                        <p>Yes. Staff members can request shift swaps through the schedule dashboard. The system checks qualifications and sends the request to a supervisor for approval. Once approved, the schedule updates automatically.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <strong>Does Smart Square show future work schedules?</strong>
+                        <p>Yes. The schedule dashboard displays upcoming shifts in calendar format. Employees can view daily, weekly, or monthly schedules. This allows staff to plan work hours and personal commitments in advance.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <strong>Why do hospitals use workforce scheduling platforms?</strong>
+                        <p>Hospitals use workforce scheduling platforms to manage staffing levels, maintain patient care standards, and coordinate employee schedules. Digital systems help managers assign shifts efficiently while giving staff clear visibility into their schedules.</p>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <!-- JavaScript -->
+    <script>
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const htmlElement = document.documentElement;
+
+        // Check for saved theme preference or default to 'light'
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        htmlElement.setAttribute('data-theme', currentTheme);
+        updateThemeButton(currentTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const theme = htmlElement.getAttribute('data-theme');
+            const newTheme = theme === 'light' ? 'dark' : 'light';
+            htmlElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeButton(newTheme);
+        });
+
+        function updateThemeButton(theme) {
+            themeToggle.textContent = theme === 'light' ? '🌙 Dark Mode' : '☀️ Light Mode';
+        }
+
+        // Scroll to Top Button
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        });
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth Scrolling for TOC Links
+        document.querySelectorAll('.toc a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Prevent theme toggle on accidental selection
+        themeToggle.addEventListener('mousedown', (e) => {
+            e.preventDefault();
+        });
+    </script>
+</body>
+</html>
